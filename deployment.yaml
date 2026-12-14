@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: springapi-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: springapi-app
+  template:
+    metadata:
+      labels:
+        app: springapi-app
+    spec:
+      containers:
+        - name: springapi-app
+          image: venkataduggirala/springapi-service:0
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8081
