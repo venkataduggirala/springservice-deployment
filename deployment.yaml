@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: springapi-app
-          image: venkataduggirala/springapi-service:0
+          image: venkataduggirala/springapi-service:11
           imagePullPolicy: Always
           ports:
             - containerPort: 8081
